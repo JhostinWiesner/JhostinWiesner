@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Jhostin
 
-<!--
-**JhostinWiesner/JhostinWiesner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer · Web Development · Data Tools · Databases**
 
-Here are some ideas to get you started:
+Building web applications and data tools at the Library Department of [Universidad Icesi](https://www.icesi.edu.co/), Cali, Colombia. Systems Engineering student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_Database-F80000?style=flat&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+
+---
+
+## Featured Projects
+
+| Project | Stack | Description |
+|---|---|---|
+| [**Consultorio Jurídico**](https://github.com/JhostinWiesner/consultorio-juridico) | Python · Django | Web application for managing legal clinic operations at Universidad Icesi, with appointment scheduling, case tracking, and notifications |
+| [**ResumeLens**](https://github.com/JhostinWiesner/ResumeLensCV-Analyzer) | Python · Streamlit | Résumé analyzer that extracts and normalizes qualifications with regular expressions, transducers, and automata, then generates validated HTML profiles · [Live demo](https://panchitos-fc.streamlit.app/) |
+| **Acquisitions Management System** | Python · Django | CRUD web application for managing acquisition requests, with automated email notifications |
+| **Personal Finance App** | Java · Spring Boot · React | Personal finance web application built with a team |
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhostin-wiesner/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jhostinwiesner@gmail.com)
+
+---
+
+*Open to software development opportunities and collaborating on web applications and data tools.*
