@@ -2,7 +2,7 @@
 
 **Software Developer · Web Development · Data Tools · Databases**
 
-Building web applications and data tools at the Library Department of [Universidad Icesi](https://www.icesi.edu.co/), Cali, Colombia. Systems Engineering student.
+Systems Engineering student at [Universidad Icesi](https://www.icesi.edu.co/), Cali, Colombia. Building web applications and data tools for the university's Library Department.
 
 ---
 
@@ -15,6 +15,7 @@ Building web applications and data tools at the Library Department of [Universid
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat&logo=mui&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
@@ -30,10 +31,10 @@ Building web applications and data tools at the Library Department of [Universid
 
 | Project | Stack | Description |
 |---|---|---|
+| **Squared²** · [API](https://github.com/JhostinWiesner/finanzas-personales-api) · [Web](https://github.com/JhostinWiesner/finanzas-personales-web) | Java · Spring Boot · React · MUI | Personal finance app: accounts, transactions, budgets with alerts, debts, and savings plans shared between users. JWT-secured REST API plus a Thymeleaf admin panel for roles and permissions; React SPA with light and dark themes and a mobile-first layout. Started as a 3-person course project, now maintained on my own |
 | [**Consultorio Jurídico**](https://github.com/JhostinWiesner/consultorio-juridico) | Python · Django | Web application for managing legal clinic operations at Universidad Icesi, with appointment scheduling, case tracking, and notifications |
 | [**ResumeLens**](https://github.com/JhostinWiesner/ResumeLensCV-Analyzer) | Python · Streamlit | Résumé analyzer that extracts and normalizes qualifications with regular expressions, transducers, and automata, then generates validated HTML profiles · [Live demo](https://panchitos-fc.streamlit.app/) |
 | **Acquisitions Management System** | Python · Django | CRUD web application for managing acquisition requests, with automated email notifications |
-| **Personal Finance App** | Java · Spring Boot · React | Personal finance web application built with a team |
 
 ---
 
